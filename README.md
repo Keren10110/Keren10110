@@ -36,7 +36,7 @@ Software Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/gip
 
 - 💟:Passionate about learning languages **ES** **EN** **FR** **IT**
 - Check the latest solutions I shared with the community: https://cuentasclaras.datocentral.org
-  https://invsight.datocentral.org
+  https://invsight.datocentral.org https://brufin.datocentral.org
 
   ## We know nothing but anything can be learned ☣️
 - ---
